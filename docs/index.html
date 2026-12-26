@@ -139,13 +139,13 @@ showSection();
 function previewArt(n,preview=false){
 const hero=document.querySelector('.hero'), panel=document.createElement('div');
 panel.className=preview?'art-panel':'art-panel waves';
-panel.innerHTML='<canvas width="960" height="800" aria-hidden="true"></canvas><div class="picker"></div><button class="pause">Pause</button> <a href="./">Exit preview</a>';
+panel.innerHTML='<canvas width="960" height="800" aria-hidden="true"></canvas><div class="picker"></div><a href="./">Exit preview</a>';
 hero.querySelector('svg').replaceWith(panel);
-const c=panel.querySelector('canvas').getContext('2d'), picker=panel.querySelector('.picker'),pause=panel.querySelector('.pause');
+const c=panel.querySelector('canvas').getContext('2d'), picker=panel.querySelector('.picker');
 if(!preview){
  picker.hidden=true;
  panel.querySelector('a').remove();
- pause.remove();
+
 }
 const names=['Signal waves','Neural paths','Contour map','Data skyline','Double helix'];
 names.forEach((name,i)=>{
@@ -193,10 +193,10 @@ function draw(t){
  dot(x-d*.35,y-d,4+2*cos(a),mint);dot(x+d*.35,y+d,4-2*cos(a),purple)
  }}
 }
-let t=.6,last=0,paused=matchMedia('(prefers-reduced-motion: reduce)').matches;
-function frame(now){if(paused)return;if(now-last>=32){if(!hero.hidden){t+=Math.min(60,now-last)*.00075;draw(t)}last=now}requestAnimationFrame(frame)}
-function play(){pause.textContent=paused?'Play':'Pause';pause.setAttribute('aria-label',pause.textContent+' animation');if(!paused)requestAnimationFrame(frame)}
-pause.onclick=()=>{paused=!paused;play()};select();play()
+let t=.6,last=0,reduceMotion=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function frame(now){if(now-last>=32){if(!hero.hidden){t+=Math.min(60,now-last)*.00075;draw(t)}last=now}requestAnimationFrame(frame)}
+select();
+if(!reduceMotion)requestAnimationFrame(frame);
 }
 const art=Number(new URLSearchParams(location.search).get('art'));
 if(Number.isInteger(art)&&art>=1&&art<=5)previewArt(art,true);else previewArt(1);
