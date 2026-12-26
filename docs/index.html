@@ -2,7 +2,7 @@
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Portfolio | Krishna Shukla</title>
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2040%2040%22%3E%3Crect%20width%3D%2240%22%20height%3D%2240%22%20rx%3D%2211%22%20fill%3D%22%23c2b3ff%22%2F%3E%3Cpath%20d%3D%22M11%2010V30M12%2021L28%2030M12%2021L28%2010%22%20fill%3D%22none%22%20stroke%3D%22%23141325%22%20stroke-width%3D%224.5%22%20stroke-linecap%3D%22round%22%2F%3E%3Ccircle%20cx%3D%2228%22%20cy%3D%2210%22%20r%3D%225%22%20fill%3D%22%23141325%22%2F%3E%3Ccircle%20cx%3D%2228%22%20cy%3D%2210%22%20r%3D%223%22%20fill%3D%22%23bcffd9%22%2F%3E%3C%2Fsvg%3E">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2048%2048%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22%23adffe1%22%2F%3E%3Cstop%20offset%3D%22.5%22%20stop-color%3D%22%23edeaff%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23a38aff%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Ccircle%20cx%3D%2224%22%20cy%3D%2224%22%20r%3D%2222.5%22%20fill%3D%22%231a192f%22%20stroke%3D%22url(%23g)%22%20stroke-width%3D%222.6%22%2F%3E%3Cpath%20fill%3D%22url(%23g)%22%20d%3D%22M14%2011h5v13l12-13h6L25%2024l12%2013h-7l-9-10-2%202v8h-5Z%22%2F%3E%3C%2Fsvg%3E">
 <meta name="description" content="Python and machine learning projects by Krishna Shukla, M.Tech CSE student at IIIT Vadodara, based in Gandhinagar.">
 <style>
 *{box-sizing:border-box}
@@ -14,9 +14,9 @@ b{font-size:23px;letter-spacing:-1px}
 a{color:inherit;text-decoration:none;font-size:15px}
 a:hover,summary:hover,b span,small{color:var(--lime)}
 .hero{padding:48px 0 60px;background:radial-gradient(ellipse 32% 55% at 78% 50%,#232038,transparent)}
-svg{width:44%;flex:none;animation:turn 85s linear infinite}
+.hero svg{width:44%;flex:none;animation:turn 85s linear infinite}
 @keyframes turn{to{transform:rotate(360deg)}}
-@media(prefers-reduced-motion:reduce){svg{animation:none}}
+@media(prefers-reduced-motion:reduce){.hero svg{animation:none}}
 small{font:13px/1.6 monospace;letter-spacing:.05em}
 h1,h2,h3{letter-spacing:-.055em;line-height:1.04;margin:20px 0}
 h1{font-size:clamp(68px,8vw,108px);line-height:.92}
@@ -71,8 +71,22 @@ header{gap:10px}header nav{gap:12px}header nav a{font-size:14px}
 header img{width:34px;height:34px}
 .hero,.about{min-height:auto}.hero{isolation:isolate}.hero .study{margin-top:12px}
 }
+
+#contact{display:grid;grid-template-columns:1.15fr 1fr;align-items:center;gap:6%;background:radial-gradient(ellipse 28% 48% at 76% 50%,#282342,transparent)}
+#contact h2{font-size:clamp(42px,6vw,80px)}
+#contact nav{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+#contact a{display:flex;gap:12px;align-items:center;border-radius:14px;padding:16px;background:#1b1b29;border:1px solid #343348}
+#contact svg:not(.flight){flex:none;color:#bfafff}
+#contact span{margin-left:auto;color:#afaec3}
+#contact .mail{display:inline-flex;background:var(--lime);color:#142522;font-weight:bold;margin:28px 0 36px;border-radius:40px;padding:14px 22px}
+#contact .mail svg:not(.flight){color:inherit}
+#contact nav a:hover{border-color:var(--lime)}
+#contact .mail:hover{background:white}
+.flight{width:100%;max-height:56vh}
+@media(max-width:740px){#contact{grid-template-columns:1fr;gap:20px;min-height:auto;background:none}#contact nav a{padding:12px 8px;gap:6px;font-size:14px}.flight{max-height:28vh}}
+@media(max-width:370px){#contact nav{grid-template-columns:1fr}}
 </style></head><body>
-<header><a href="#home" aria-label="Krishna Shukla home"><img alt="" width="42" height="42" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2040%2040%22%3E%3Crect%20width%3D%2240%22%20height%3D%2240%22%20rx%3D%2211%22%20fill%3D%22%23c2b3ff%22%2F%3E%3Cpath%20d%3D%22M11%2010V30M12%2021L28%2030M12%2021L28%2010%22%20fill%3D%22none%22%20stroke%3D%22%23141325%22%20stroke-width%3D%224.5%22%20stroke-linecap%3D%22round%22%2F%3E%3Ccircle%20cx%3D%2228%22%20cy%3D%2210%22%20r%3D%225%22%20fill%3D%22%23141325%22%2F%3E%3Ccircle%20cx%3D%2228%22%20cy%3D%2210%22%20r%3D%223%22%20fill%3D%22%23bcffd9%22%2F%3E%3C%2Fsvg%3E"></a><nav aria-label="Main"><a href="#home">Home</a><a href="#projects">Projects</a><a href="#about">About</a><a href="#contact">Contact</a></nav></header>
+<header><a href="#home" aria-label="Krishna Shukla home"><img alt="" width="42" height="42" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2048%2048%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22%23adffe1%22%2F%3E%3Cstop%20offset%3D%22.5%22%20stop-color%3D%22%23edeaff%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23a38aff%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Ccircle%20cx%3D%2224%22%20cy%3D%2224%22%20r%3D%2222.5%22%20fill%3D%22%231a192f%22%20stroke%3D%22url(%23g)%22%20stroke-width%3D%222.6%22%2F%3E%3Cpath%20fill%3D%22url(%23g)%22%20d%3D%22M14%2011h5v13l12-13h6L25%2024l12%2013h-7l-9-10-2%202v8h-5Z%22%2F%3E%3C%2Fsvg%3E"></a><nav aria-label="Main"><a href="#home">Home</a><a href="#projects">Projects</a><a href="#about">About</a><a href="#contact">Contact</a></nav></header>
 <main><section class="hero" id="home"><div><small>Data science &amp; applied ML</small><h1>Krishna<br><span>Shukla</span></h1>
 <p>I’m curious about what changes when you look beyond the averages. I use Python to explore patterns, build visualisations and explain how models make decisions.</p><p class="study">M.Tech in Computer Science &amp; Engineering · IIIT Vadodara</p>
 <div class="links"><a href="#projects">Explore my work →</a><a href="https://www.linkedin.com/in/krishna-shukla15">LinkedIn ↗</a></div></div>
@@ -81,12 +95,22 @@ header img{width:34px;height:34px}
 <article><div class="preview"><strong>661 → 95</strong>False alarms · local test</div><div><small>01 / Scikit-learn / FastAPI</small><h3>Transaction review</h3><p>Compare three classifiers on a chronological split. Move the threshold to see how many false alarms and missed cases each model produces.</p><div class="links"><a href="https://fraud-detection-imkrish.streamlit.app/">Open demo ↗</a><a href="https://github.com/KrishnaShukla15/transaction-anomaly-detection">Source code ↗</a></div></div><details><summary>What changed in testing</summary><p>The public demo uses synthetic data. On 67,922 local test transactions at a 0.90 threshold, adding merchant category and calendar features raised Random Forest F1 from 0.316 to 0.621 and reduced false alarms by 566. Missed cases rose from 82 to 97.</p></details></article>
 <article><div class="preview"><strong>Inv-002 → INV002</strong>Normalized ID match</div><div><small>02 / Pandas / Streamlit</small><h3>DataConCile</h3><p>Compare IDs across two spreadsheets, inspect duplicates and decide whether to accept near matches before exporting an Excel report.</p><div class="links"><a href="https://dataconcile-imkrish.streamlit.app/">Open demo ↗</a><a href="https://github.com/KrishnaShukla15/DataConCile">Source code ↗</a></div></div><details><summary>Try the built-in example</summary><p>At 70% similarity, accept the suggested spelling match. The match count rises from two to three out of seven rows. Duplicate IDs remain unresolved.</p></details></article>
 <article><div class="preview"><strong>9,720 rows</strong>50 catalogue categories</div><div><small>03 / Pandas / VADER</small><h3>MedPrime</h3><p>Search 9,720 catalogue rows across 50 categories. On the sentiment page, edit a fictional review to see how its wording affects the score.</p><div class="links"><a href="https://medprime-imkrish.streamlit.app/">Open demo ↗</a><a href="https://github.com/KrishnaShukla15/MedPrime-medicine-recommender">Source code ↗</a></div></div><details><summary>What repeated text reveals</summary><p>After normalizing case and spacing, the catalogue contains 290 distinct descriptions. Shared descriptions do not establish product equivalence. This is an educational data exploration tool.</p></details></article>
-</section><section class="about" id="about"><div><h2>About me</h2><p>I'm based in Gandhinagar. One question I explored in my transaction project was how a small change in a model’s threshold affects the number of cases a team has to review.</p><p>I work with Python, SQL, Pandas, Streamlit and Power BI.</p><p>I'm open to internships, collaborative projects and opportunities in data science and analytics.</p><a class="touch" href="#contact">Get in touch →</a></div><div><h3>Education</h3>
+</section><section class="about" id="about"><div><h2>About me</h2><p>I'm based in Gandhinagar. One question I explored in my transaction project was how a small change in a model’s threshold affects the number of cases a team has to review.</p><p>I’ve worked with Python, SQL, Pandas, Streamlit and Power BI.</p><p>I’m looking forward to collaborating on new projects and exploring opportunities to put my skills to work.</p><a class="touch" href="#contact">Get in touch →</a></div><div><h3>Education</h3>
 <p>M.Tech in Computer Science &amp; Engineering<br><small>IIIT Vadodara · In progress</small></p>
-<p>B.Tech in Computer Science &amp; Engineering<br><small>JIET · 2024</small></p>
-<p>Class XII · CBSE · PCM<br><small>Kendriya Vidyalaya AFS Wadsar · 2020</small></p>
-<p>Class X · CBSE<br><small>Tapovan International School · 2018</small></p></div></section></main>
-<footer id="contact"><h2>Get in touch</h2><a href="mailto:iamkrish015@gmail.com">iamkrish015@gmail.com</a><nav><a href="https://github.com/KrishnaShukla15">GitHub</a><a href="https://www.linkedin.com/in/krishna-shukla15">LinkedIn</a><a href="https://www.credly.com/users/krishnashukla.15/badges/credly">Credly</a><a href="https://devfolio.co/@Imkrish15">Devfolio</a></nav></footer><script>
+<p>B.Tech in Computer Science &amp; Engineering<br><small>JIET · 2024 · 8.9 CGPA</small></p>
+<p>Class XII · CBSE · PCM<br><small>Kendriya Vidyalaya AFS Wadsar · 2020 · 87.40%</small></p>
+<p>Class X · CBSE<br><small>Tapovan International School · 2018 · 77.80%</small></p></div></section></main>
+<footer id="contact"><div><h2>Get in touch</h2><a class="mail" aria-label="Email Krishna Shukla" href="mailto:iamkrish015@gmail.com"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="4"/><path d="m3 6 9 7 9-7"/></svg> Email me ↗</a><nav aria-label="Professional profiles"><a href="https://github.com/KrishnaShukla15"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21v-4c-4 1-4-2-6-2m12 6v-4q0-1-1-2c5-.5 7-5 4-9l.1-3-4 1a13 13 0 0 0-5 0L5 3l.3 3c-3 4-1 8.5 4 9q-1 1-.3 2"/></svg>GitHub<span aria-hidden="true">↗</span></a><a href="https://www.linkedin.com/in/krishna-shukla15"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="4"/><path d="M7 10v7m0-11v.4M11 10v7m0-4c0-4 6-5 6 0v4"/></svg>LinkedIn<span aria-hidden="true">↗</span></a><a href="https://www.credly.com/users/krishnashukla.15/badges/credly"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="7"/><path d="m9 9 2 2 4-4M7 14l-1 8 6-3 6 3-1-8"/></svg>Credly<span aria-hidden="true">↗</span></a><a href="https://devfolio.co/@Imkrish15"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m7 7-5 5 5 5m10-10 5 5-5 5M14 4l-4 16"/></svg>Devfolio<span aria-hidden="true">↗</span></a></nav></div>
+<svg class="flight" viewBox="0 0 440 380" aria-hidden="true">
+<defs><pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="9" cy="9" r="1" fill="#bcb0ff" opacity=".38"/></pattern></defs>
+<circle cx="220" cy="190" r="184" fill="url(#dots)"/>
+<path d="M35 268C120 373 235 266 148 230S97 362 226 201" fill="none" stroke="#a4f1d5" stroke-width="2" stroke-dasharray="6 7"/>
+<circle cx="35" cy="268" r="5" fill="#a4f1d5"/>
+<path d="M121 151 371 60 218 186Z" fill="#dbd4ff"/>
+<path d="M218 186 371 60 232 258Z" fill="#7967cf"/>
+<path d="M232 258 250 196 282 216Z" fill="#a4f1d5"/>
+<path d="M246 190 371 60 326 249Z" fill="#b6a4ff"/>
+</svg></footer><script>
 const views = [...document.querySelectorAll('main > section, footer')];
 function showSection(){
   const current = views.find(view => view.id === location.hash.slice(1)) || views[0];
