@@ -2,9 +2,9 @@
 
 **[Portfolio](https://krishnashukla15.github.io/KrishnaShukla15/)** · [Credly](https://www.credly.com/users/krishnashukla.15/badges/credly) · [Devfolio](https://devfolio.co/@Imkrish15)
 
-I build Python applications for data analysis, machine learning and automation. I’m especially interested in how algorithms handle ambiguous cases and how to make their decisions easier to inspect.
+I build tools for working with messy data. I’m particularly interested in the decisions that come after a model returns a score. Should two records be merged? Which transactions need a closer look?
 
-In DataConCile, I designed the matching process so users can review uncertain matches before accepting them. In Transaction Review, I made the classification threshold adjustable so users can see how catching more fraud affects false alarms.
+![Python](https://img.shields.io/badge/Python-202735?style=flat&logo=python&logoColor=77C8FF) ![pandas](https://img.shields.io/badge/pandas-202735?style=flat&logo=pandas&logoColor=D4B5FF) ![scikit-learn](https://img.shields.io/badge/scikit--learn-202735?style=flat&logo=scikitlearn&logoColor=FFB65C) ![Streamlit](https://img.shields.io/badge/Streamlit-202735?style=flat&logo=streamlit&logoColor=FF7272) ![FastAPI](https://img.shields.io/badge/FastAPI-202735?style=flat&logo=fastapi&logoColor=67E2C4)
 
 ## Selected projects
 
@@ -14,6 +14,6 @@ In DataConCile, I designed the matching process so users can review uncertain ma
 | [DataConCile](https://github.com/KrishnaShukla15/DataConCile) | Match IDs across two spreadsheets, review possible typos and export an Excel report. | [Try matching](https://dataconcile-imkrish.streamlit.app/) |
 | [MedPrime](https://github.com/KrishnaShukla15/MedPrime-medicine-recommender) | Explore repeated catalogue descriptions and see how wording affects VADER sentiment scores. | [Try fictional reviews](https://medprime-imkrish.streamlit.app/) |
 
-**Tools I use** · Python · SQL · pandas · scikit-learn · Streamlit · FastAPI · Power BI
+## Earlier work
 
-I welcome collaborations on open-source tools for data quality and model evaluation.
+In 2022 I worked on a [fitness club website](https://github.com/KrishnaShukla15/WebD-Project), [JavaScript form validation](https://github.com/KrishnaShukla15/FormValidate) and a [BookMyShow interface in React](https://github.com/KrishnaShukla15/BookMyShow-Clone-React). My [coding exercises](https://github.com/KrishnaShukla15/competitive-Codes) include some of my earlier Python practice.
