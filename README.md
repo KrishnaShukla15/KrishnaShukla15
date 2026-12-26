@@ -1,10 +1,10 @@
 # Krishna Shukla
 
-**[Portfolio](https://krishnashukla15.github.io/KrishnaShukla15/)** · [LinkedIn](https://www.linkedin.com/in/krishna-shukla15) · [Credly](https://www.credly.com/users/krishnashukla.15/badges/credly) · [Devfolio](https://devfolio.co/@Imkrish15)
+**[Portfolio](https://krishnashukla15.github.io/KrishnaShukla15/)** · [Credly](https://www.credly.com/users/krishnashukla.15/badges/credly) · [Devfolio](https://devfolio.co/@Imkrish15)
 
-I’m pursuing an M.Tech in Computer Science and Engineering at IIIT Vadodara. I build tools that help people spot errors in data and understand how models make decisions.
+I love figuring out how things work under the hood. I usually start with a question, write a small Python script to test an idea, then build something other people can try.
 
-One question I’ve explored is how many extra transactions a team would need to review to catch more fraud. You can try that trade-off in the first demo below.
+Lately, I’ve been exploring machine learning and automation. Two questions behind my projects are *When is a typo close enough to count as a match?* and *How many false alarms come with catching more fraud?*
 
 ## Selected projects
 
@@ -14,4 +14,6 @@ One question I’ve explored is how many extra transactions a team would need to
 | [DataConCile](https://github.com/KrishnaShukla15/DataConCile) | Match IDs across two spreadsheets, review possible typos and export an Excel report. | [Try matching](https://dataconcile-imkrish.streamlit.app/) |
 | [MedPrime](https://github.com/KrishnaShukla15/MedPrime-medicine-recommender) | Explore repeated catalogue descriptions and see how wording affects VADER sentiment scores. | [Try fictional reviews](https://medprime-imkrish.streamlit.app/) |
 
-I’ve worked with Python, SQL, Pandas, scikit-learn, Streamlit, FastAPI and Power BI. I’m looking forward to collaborating on new projects and exploring opportunities to put these skills to work.
+**Tools I use** · Python · SQL · pandas · scikit-learn · Streamlit · FastAPI · Power BI
+
+Always up for collaborating on a project or comparing approaches to a tricky problem.
